@@ -1,12 +1,6 @@
 {
- "updatedAt": "2026-12-21T00:53:40.257227+00:00",
+ "updatedAt": "2026-12-21T06:38:20.934147+00:00",
  "items": [
-  {
-   "title": "Coupe de France. Racing Club de Strasbourg : ce sera Le Havre de Valérien Ismaël à la Meinau en seizièmes !",
-   "source": "Les Dernières Nouvelles d'Alsace",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOb0RMcWxsQWVjbVV6WndLd0NacldMd1VBZFBveGtTcnV2VkY0U0RudlJQVlEyUXlRODQ5RnFlQzdNQ1lzbnVFeU1IZ2hQMUNZUTZKTmdvT0JPMk9NVlFhSVVPUHRzRkNqalFpWlRkUXpSSGpsWHRveS1XWFk1Z3prcVN6NXVhenNzVVYwVnNwZEZwNGNKTEtrSU4xQWFDTFFYczRxMlotNm9idFVmeVNoTTcxUm1NVGZ4MWF3Yg?oc=5",
-   "date": "2026-12-20T19:30:47+00:00"
-  },
   {
    "title": "Football – Coupe de France : le HAC fait le job et confirme son redressement",
    "source": "Paris Normandie",
@@ -18,6 +12,12 @@
    "source": "France 3 Régions",
    "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQTS1Lc0cwWFR1UVQzRzgyWnFrckdkZjgtM3RIVFZTazVWX01CYnZjOVRaS1dtV0xzWm15SVVJT2hZaHFqS3h3LWUyUFRYM1JPQ3FodTZ4SzVQNXZyb3p6RDZkc0E5a0thVFhvNTdtZlc0T3BaZ3JuVkRBU2FCRzcycG9oU0VkclduRHRqMXhFWTFFS0hicUdrWVE1Z1NnOGdkWDZPckU4NDZxcTBhVWdCWFgwY002Q2VRRUJnX1FRX1VUYkFvRTFmaE5JdVBZVTVTX2hHTlpPZTJWdmdHaWw5RUNKeXhncTllZEQtbzdkcng4Qm5lcHVNdDl0aFJ6N1BqZlRrRW1MSk1MZ2xYd3Q2WXEtdnB6WWlMN1Etb0dQMWhmRlk0cXJKZlZR?oc=5",
    "date": "2026-12-20T11:00:03+00:00"
+  },
+  {
+   "title": "Coupe de France. Racing Club de Strasbourg : ce sera Le Havre de Valérien Ismaël à la Meinau en seizièmes !",
+   "source": "Les Dernières Nouvelles d'Alsace",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOb0RMcWxsQWVjbVV6WndLd0NacldMd1VBZFBveGtTcnV2VkY0U0RudlJQVlEyUXlRODQ5RnFlQzdNQ1lzbnVFeU1IZ2hQMUNZUTZKTmdvT0JPMk9NVlFhSVVPUHRzRkNqalFpWlRkUXpSSGpsWHRveS1XWFk1Z3prcVN6NXVhenNzVVYwVnNwZEZwNGNKTEtrSU4xQWFDTFFYczRxMlotNm9idFVmeVNoTTcxUm1NVGZ4MWF3Yg?oc=5",
+   "date": "2026-12-20T05:41:44+00:00"
   },
   {
    "title": "Le Havre bat Racing Colombes 92 en Coupe de France",
@@ -164,10 +164,10 @@
    "date": "2026-12-17T14:30:05+00:00"
   },
   {
-   "title": "Le Havre AC : Abdoulaye Touré lâche des adieux amers dont le timing interpelle",
-   "source": "Foot en France",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRzYtemcycmwyTjV1ZmdmRl95bWRoMk4xQ2QtdmRqNUVudXlHNVVUdFhmeFhENktMckkwa1ctQlFvRC1zOTZXOGZkbVl5bF9XS0psNlBfbHNKYUQtTnVHbFNTMmpOeFo0alQtbHRSc2s2bW1VMmNxNnJTSTBfd1FIeDFqdDFqMUticXl3ZWlyLUx0aG1HbDU2N093dHdBb0JZaVBzeURRNk9QZWgtRnNtZmJ1Z01GUQ?oc=5",
-   "date": "2026-12-17T08:36:00+00:00"
+   "title": "Coupe de France : Avant Racing Club de France - HAC : la conférence de presse",
+   "source": "Havre Athletic Club",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZ25mOGpyUS1iRHRfY21tVEhYS3NMdEozVjQwVjlUbUhsR2s3cUhjMkxuZzJnSk5SLXItMmZWbUQ2S3NGVWhCRzZJTW1NUFZzejlQUzN5MTZHNlZMVjdGdDZHSUg2YkxFN3pWc0w0RmFrVEVFNmwyYjl4eW9HMHJrQm9iZTNrem5MUDZoSWV4dTRNbHFPaUYxZWppaW81T3l2QU93?oc=5",
+   "date": "2026-12-17T14:30:00+00:00"
   },
   {
    "title": "\"Il faut savoir quitter la table\" : Abdoulaye Touré, le milieu de terrain du HAC, officialise son départ",
@@ -200,22 +200,10 @@
    "date": "2026-12-15T11:29:17+00:00"
   },
   {
-   "title": "« La confiance est définitivement rompue » : les supporters du Havre en remettent une couche",
-   "source": "SO FOOT.com",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNN2VEWnFtSGxnbm85Um96Nk1sNVMzblBqTk1uS0lWeXFWeG5FenBzZDZjaF96NjNZM09PX2VJbHlPS3paVVQ1Qkx6ZmdaVHZ5alVPS014SjNEYU1ONTZ6NmFzLVBfYjBrQ3N3WkxDSW0wOWdLOEZuV01DWTFhbzFTSDE2aWtXVk9GOUpRWTNaWEtST01QV1p3OEN4c0tJb25NQVNZYXdFUTNvRTBPZTdJUjNQSElsU1E?oc=5",
-   "date": "2026-12-15T07:55:47+00:00"
-  },
-  {
    "title": "Le Havre AC - \"La confiance est définitivement rompue...\", les supporters exigent le départ des propriétaires",
    "source": "MadeInFoot",
    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQOGphSTM4S1VGWHJLX0hRLWNkUEQ1blNzSGgwNWU4bzVxa3hRdk1GSW5xN1Zkd0hCdlJ0dlRYYTFnUTk4TFJONUZMbl9RUDJTTE9RR21rSTlhZXhEa3lyXzk4am43eUM5dWxBUFVfb2x1bHFsMEJjd2xBSXh4bWw5c3pnZ2hMaGoySnltWUMyTlJyX0xTbnRhNGVTLUNVa09HVi0xNC1FMkpVeU9heDNNcXVVV2hnSXdBeDNRQnRrM0dnbTRUQXRoNWFNMlNudGRSazFvM1lCWDhTVEpacy01Wl9WY3ItWkhwbW9BT3R5cUY4dE1X?oc=5",
    "date": "2026-12-15T07:47:00+00:00"
-  },
-  {
-   "title": "Football Ligue 1 replay du 14/12/2026 : TOP BUT de Maja, Bodart XXL, Le HAC ENCHAINE face au Mans |…",
-   "source": "TV-Programme.com",
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPdzU0eDNxVHZqbk1PQmhrczJpTWpmMkdCZHMyZUZWX3M2bXE3REdoNl9WU2tIRFdlU3g5czhGTVpDZlVaQ1hzSWhJRVZNNUxDYjctT1B4LXZWNjhTM25oVzY0TzJPbVNKSUVfR2VEaXI0LW1XZVlrSDBCSkh0MERkaFdselQtY3BfV3RCTWk0V1p1SGlVUG9xNEN2Q2lUb2dOR3J2NnFUNk9LU0JlYVgtQVhHZTViMFdmQ3lOVzJfS3BRb2owT2JQVGxPWThuWHROaFBlMFgtUG5tQmdhcVNtM084WmdvT1NtUGdLWUFmZEtuVTlONmI0?oc=5",
-   "date": "2026-12-14T06:07:38+00:00"
   }
  ]
 }
