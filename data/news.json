@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T05:51:55.416143+00:00",
+ "updatedAt": "2026-12-27T12:20:53.437961+00:00",
  "items": [
   {
    "title": "Le Havre-PSG : les choix de Luis Enrique et les joueurs en vue",
@@ -26,6 +26,12 @@
    "date": "2026-12-24T20:59:00+00:00"
   },
   {
+   "title": "Ligue 1 : Touba opéré, Le Havre privé de son roc",
+   "source": "PenseBet",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBrQ01DeGl0cngxZGZHMUNLMXVGckt3V3ZaeGlJY1JEZFY3OTFUUEZoRWZuemxhU1VxcnhXbFk0U29hdkN2RmMwRmtxVHpVcHV0bmRacjEzWkJIdzVnYTdybjRQNE5saWlMZWg4US1vQnZPbzJhMjhZ?oc=5",
+   "date": "2026-12-24T20:15:42+00:00"
+  },
+  {
    "title": "Le Havre gagne enfin avec Ismaël, en subissant 21 tirs par match",
    "source": "WeSportFR.com",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4yNy0tay1lYlRoSldoMmU4aFR2OGQ0a09yR1BkdWVUMzlBYmg4aEpHVlRpeEVERGZHc0kyNGc3TlQ0b1IwRy1EZmxUSVlNc3hSY1RIZnZIeUVaYjhCYUFlRVVRbnRVd01IeEVrbm9jcE5ITEFnb1E?oc=5",
@@ -36,12 +42,6 @@
    "source": "DailyMercato",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBpTjNSOGo0WmxJdV9hMDZPVjZ6di0zb0Mwb3RDbGRidGlZS3owbFMzSnlJMnU1amh1SG5kRHVaT1NDbXBjNnpTell0LTg3YlMwNDFPMFJPV2x1Mjh3eUJjQXUzay1RMXVta0c5MFI5c1hpbEJucU8xQjd1TGVVdw?oc=5",
    "date": "2026-12-24T16:41:00+00:00"
-  },
-  {
-   "title": "Le Havre privé d'un cadre de sa défense",
-   "source": "Sports - Orange",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMlA1WkVVb3dHQzVlWGQ2ZXBHNUtoeWFLZHZLUmRLUFhfbzBIQ0dLRm8xcWp1YWZCRWgyVElEcnA2TjN4c195QjNhQ1hDVHF2ZnljQ0kwRnUxTlVldHBXN3kxYTBBajBQdEQwVURIa2VmQkd1WGFScHlKbTIxbm9nM2lOREluRUMwM1luQS11TjhsR05ucmZraHBnM2lkQzJacHlNaEE5MlRqemxYdURvUTJ6amYtUQ?oc=5",
-   "date": "2026-12-24T16:02:06+00:00"
   },
   {
    "title": "Pronostic Strasbourg Le Havre - Coupe de France (09/01/2027)",
@@ -68,12 +68,6 @@
    "date": "2026-12-24T15:10:00+00:00"
   },
   {
-   "title": "Le Havre : Ahmed Touba a été opéré d'une appendicite et sera absent plusieurs semaines",
-   "source": "L'Équipe",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQY0s3dEhFTmVBTkJkVXJGRVVUYUY4UGNmVGJ3Z3VKcjF5Z2V0N1hwOWR2Q0JTdkpEMzZ5ZVNXcVlVNDROMGllbFdpSGQwb2RwUGFLTjZpMUx5SDZONUl4OW1lSEFYVlVRMG5DQk9XWGx4OVQ1eDVMaXNSR1cyRTBYeUVNd3l6eTFORG1uOHhqR2d4enZuYS05cWhfV3hfaDRZenl5Y1VZbDNOSF9EQS1ZQlRlNDZ3bmtMREdjSEhqYS1Mbkt2dWYzN19ncnRkaHhS?oc=5",
-   "date": "2026-12-24T15:01:16+00:00"
-  },
-  {
    "title": "Mercato Le Havre : Un ailier de Strasbourg débarque pour contourner la DNCG",
    "source": "Score.fr",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYlFrTjAzUkxhU3BfcUFKR2g3LXpBQThXcmw0UkJkaXNySjdzbzk4VDFMcW1CQzB6NFNnS2ZqVEdKcXRvMnFNbHZlTzczSkVfX0trN01kMzc0NFZaNjF3dEc2dk1FZ2JqYUJoTUdQaDdjRUFyblgySm5mOUx6SXl0MFoxRUxkX09TZV8zTXdfMEN2YXJMcDVwbzZlMkZqMllIQmtNbUxWa2k2c1YteTJhU2FEbw?oc=5",
@@ -96,12 +90,6 @@
    "source": "Foot Sur 7",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQmg4WTJTdk1KNnp5WVNPNkdZU0FJaGhGSUlmQ0ZPaDYxS1pyQTVUNUlzYlpSVHZrSl9OUE05Y1VZNnNzQVpHNEJBVmNQN2hLdzRURzhtTEtrN2NLR1dUd0VzX1AyTUdCT0lKU2oxQlRwSWhST0FSbk5Yd0RYVm1idjdmOFRSaTBPcV9JbEgxOEZOa1Bk?oc=5",
    "date": "2026-12-24T09:38:20+00:00"
-  },
-  {
-   "title": "Ligue 1 : Le Havre et Le Mans sur la piste d'un jeune attaquant suédois",
-   "source": "Foot National",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPX0o2MGpKRHh2SGl3UmRKMmVSMU9vN09WWThpeHdxdGZ4S0lUbllha1JXUFliQkJDSlRrOE13ZTk4aFVraTVYTko2WUNQX1FrT2h3OGdEdVk1eS1uLTF0NGgxajRZU1lyMWxLYjM2M1c5aU5nQkVDODN5dEVJeWRCSkxNOUNVX1ZfaERkV1J1cS05NFRZTjF2TFYxYUw4N2s3M0J6QUZaNVFQVjd6WGlUMm1URQ?oc=5",
-   "date": "2026-12-24T09:27:00+00:00"
   },
   {
    "title": "Simon Ebonog (Le Havre) : le profil parfait pour le RC Lens",
@@ -168,18 +156,6 @@
    "source": "Paris Normandie",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVDVOd3pfUjhhRVE0YmZPRXBVZkp2b2lZcXMzTjN3MW9jZXZ2STJNQzBTaTlYZzVnQ3prSlhvcTZfYkMwOWVDMEoxR3FKQ01UMExYTXdpeDJselk0NFdoWG9UWW9wZkpSOVQ2d2NqWmVuVk8zWUpRRzVOSS1SYlIxOW81WjlBcS1TaVJXSGlGWGpHc2hLUkZBVGlnYnRVN01tVUJnZlMxSDUtRm9GT3pBVHFDREpqdGY4aW5DQVl4YkY5WWJyTi1xSWNhVQ?oc=5",
    "date": "2026-12-20T16:23:41+00:00"
-  },
-  {
-   "title": "OM - OM-Le Havre : les notes des Olympiens",
-   "source": "FootMarseille",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB5SDBWcjMyb2hKbUd6b1diNjRnTmVtYTY4eFNUOXFzUDdEb1lFaldiSmdQUzlabGJuRFhjVUxrdFBtYzBIQ09KOW9BdGxmOFpXY0c5UlVVSTRDMF8wYUIwLU1jS2ttYWU3MTREUFBoSGM3Q3Y0aHhTVmlJOWY?oc=5",
-   "date": "2026-12-20T12:25:53+00:00"
-  },
-  {
-   "title": "Le Havre à la fête, déception pour QRM et Rouen : le bilan des 32ème de finale de la Coupe de France pour les Normands",
-   "source": "France 3 Régions",
-   "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQTS1Lc0cwWFR1UVQzRzgyWnFrckdkZjgtM3RIVFZTazVWX01CYnZjOVRaS1dtV0xzWm15SVVJT2hZaHFqS3h3LWUyUFRYM1JPQ3FodTZ4SzVQNXZyb3p6RDZkc0E5a0thVFhvNTdtZlc0T3BaZ3JuVkRBU2FCRzcycG9oU0VkclduRHRqMXhFWTFFS0hicUdrWVE1Z1NnOGdkWDZPckU4NDZxcTBhVWdCWFgwY002Q2VRRUJnX1FRX1VUYkFvRTFmaE5JdVBZVTVTX2hHTlpPZTJWdmdHaWw5RUNKeXhncTllZEQtbzdkcng4Qm5lcHVNdDl0aFJ6N1BqZlRrRW1MSk1MZ2xYd3Q2WXEtdnB6WWlMN1Etb0dQMWhmRlk0cXJKZlZR?oc=5",
-   "date": "2026-12-20T11:00:03+00:00"
   }
  ]
 }
